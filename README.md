@@ -20,6 +20,8 @@ While other plugins can be complex, simpleParallax.js is notable for its simplic
 
 Give it a try!
 
+From the same author: [videolighting](https://github.com/geosigno/videolighting) makes a page pick up the colors of the video it plays, with a glow around the player like YouTube's ambient mode.
+
 ## Installation
 
 Install the package with your favourite package manager:
